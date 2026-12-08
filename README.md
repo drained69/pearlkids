@@ -1,4 +1,4 @@
-# PP 🌍
+# PP Christmas Edition 🎄
 
 A gentle two-player game for **Aariel (4)** and her big brother **Keith (5)**, with a touch of
 **South Africa** and **St Helena** in its animals, flags and facts.
@@ -24,10 +24,14 @@ to hear a question again.
 
 ---
 
-## The eight worlds
+## The twelve worlds
 
 | World | What it practises |
 |---|---|
+| 🎄 **Tree Trimming** | Matching decorations, counting ornaments, filling in garland patterns |
+| 🎁 **Toy Workshop** | Matching toys, putting them in order, counting boxes needed |
+| 🦌 **Reindeer Run** | Counting hoofprints, identifying positions, following arrow trails |
+| 🍪 **Christmas Kitchen** | Counting treats, adding and taking away, recognising equal groups |
 | 🔢 **Count with me** | Counting 1–10, matching a number to a group, number order, missing numbers |
 | 🔤 **Letter safari** | Letter names and sounds, first sounds, capital letters, alphabet order |
 | 🎨 **Colours & shapes** | Naming colours, circles, squares, triangles, rectangles, stars, hearts |
@@ -40,7 +44,8 @@ to hear a question again.
 Each quiz level has **12 questions, six per child**, with a halfway break.
 Aariel gets more picture matching, recognition and small-number counting. Keith
 gets more sequences, clues and larger sums. They alternate who starts each
-level. In Memory Match, they flip two cards and pass the turn.
+level. In Memory Match, they flip two cards, then tap **Next** when the other
+child has the phone.
 
 ### Shared rewards
 
@@ -50,14 +55,15 @@ level. In Memory Match, they flip two cards and pass the turn.
   carries the current streak into the second part.
 - 🏅 One sticker for finishing both parts of a world. Their shared sticker book
   shows their best streak as well.
-- 🏆 Confetti and a song when they collect all eight stickers.
+- 🎄 Confetti and a short rendition of “Jingle Bells” when they collect all four Christmas stickers.
+- 🏆 A celebration for completing the full twelve-sticker book.
 
 ---
 
 ## Local flavour
 
 - **South Africa:** the flag, lions, elephants, giraffes, zebras, rhinos, cheetahs,
-  African penguins, and *Sawubona · Molo · Hallo · Dumela* on the home screen.
+  African penguins, and local vocabulary.
 - **St Helena:** Jonathan the tortoise (over 190 years old), the wirebird,
   humpback whales, whale sharks, Jamestown and island life.
 - Little facts appear after many answers ("A rhino's horn is made of the same stuff
@@ -75,16 +81,19 @@ level. In Memory Match, they flip two cards and pass the turn.
 
 Other details:
 
-- Wrong answers are gentle and still teach: "That is a zebra. Try again!" The
-  wrong choice fades away so the child narrows it down, and the right answer gently glows after one wrong choice in
-  a two-choice question or two wrong choices otherwise.
+- Wrong answers are gentle: "Good try! Let’s try again." The question is read
+  again, the wrong choice fades away so the child narrows it down, and the right answer gently glows after one wrong choice in
+  a two-choice question or two wrong choices otherwise. The hint also has an outline
+  for play with sound or motion turned off.
 - Every right answer sends a star flying up to the star counter; the progress bar
   shows how far they’ve come.
 - Right answers are reinforced out loud: "B is for ball", "3 and 2 make 5",
-  "There are 7 lions". Facts are read to the end before the game moves on, and
-  a **Next** button lets them move on when ready.
+  "There are 7 lions". The answer and any fact stay on screen. The **Next** button shows
+  the next child’s name and symbol, so there is time to pass the phone.
 - On devices without flag emoji (Windows), the flag questions are swapped for
   other questions automatically.
+- ⏸ opens a break screen during a level. They can return to the worlds screen
+  and resume the same turn with **Keep playing** while the page stays open.
 - 🔊 / 🔇 on the home screen turns sound and speech on or off.
 - Stars, stickers and the best streak are saved **on that device only** (browser storage).
 
